@@ -1,0 +1,24 @@
+### GET ALL
+GET http://localhost:3000/api/notes
+
+### POST
+POST http://localhost:3000/api/notes
+Content-Type: application/json
+
+{
+  "judul": "Test Lagi",
+  "isi": "Isi baru"
+}
+
+### PUT
+PUT http://localhost:3000/api/notes/1
+Content-Type: application/json
+
+{
+  "judul": "Update Judul",
+  "isi": "Update isi note"
+}
+
+### DELETE
+
+DELETE http://localhost:3000/api/notes/1
